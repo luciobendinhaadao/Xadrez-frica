@@ -1,0 +1,3 @@
+"use client";
+import Link from "next/link";
+export function SiteHeader({locale}:{locale:string}){return <header style={{background:"white",borderBottom:"1px solid #e5ebe7"}}><div className="container" style={{height:64,display:"flex",alignItems:"center",justifyContent:"space-between"}}><Link href={`/${locale}`} style={{fontWeight:900,fontSize:19,color:"#104b36"}}>♟ XADREZ ÁFRICA</Link><nav style={{display:"flex",gap:14,fontSize:14,fontWeight:700}}><Link href={`/${locale}/feed`}>Feed</Link><Link href={`/${locale}/tournaments`}>Torneios</Link><Link href={`/${locale}/profile`}>Perfil</Link></nav></div></header>;}

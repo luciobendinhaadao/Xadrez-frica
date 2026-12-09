@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default async function Register({params}:{params:Promise<{locale:string}>}){const {locale}=await params;return <main className="container" style={{maxWidth:480,padding:"40px 0"}}><h1>Junta-te ao Xadrez África</h1><p className="muted">Cria a tua identidade na comunidade africana de xadrez.</p><Link className="btn" href={`/${locale}/login`}>Já tenho conta</Link></main>;}

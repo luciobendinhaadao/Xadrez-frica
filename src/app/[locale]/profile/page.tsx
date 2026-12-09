@@ -1,0 +1,1 @@
+export default function Profile(){return <main className="container" style={{padding:"32px 0"}}><h1>Perfil do enxadrista</h1><p className="muted">Username, país, cidade, clube, título e links Chess.com/Lichess.</p></main>;}
